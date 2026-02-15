@@ -1,0 +1,126 @@
+[debug] [2026-02-15T16:06:09.742Z] ----------------------------------------------------------------------
+[debug] [2026-02-15T16:06:09.745Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-02-15T16:06:09.746Z] CLI Version:   15.6.0
+[debug] [2026-02-15T16:06:09.746Z] Platform:      win32
+[debug] [2026-02-15T16:06:09.746Z] Node Version:  v24.13.1
+[debug] [2026-02-15T16:06:09.746Z] Time:          Sun Feb 15 2026 18:06:09 GMT+0200 (Israel Standard Time)
+[debug] [2026-02-15T16:06:09.746Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\kfir6\Desktop\study\nutrigenetics\dabetes_app\T2MD_app\t2md_app\build\web
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-02-15T16:06:21.821Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-15T16:06:21.822Z] > authorizing via signed-in user (kfir648@gmail.com)
+[debug] [2026-02-15T16:06:30.950Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:30.951Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:30.953Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-15T16:06:30.953Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"t2md-app"}
+[debug] [2026-02-15T16:06:31.337Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-15T16:06:31.337Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"t2md-app"}
+[debug] [2026-02-15T16:06:32.768Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:32.768Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:32.769Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2026-02-15T16:06:32.769Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"t2md-app","name":"t2md-app"}
+[debug] [2026-02-15T16:06:33.819Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2026-02-15T16:06:33.819Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.6571955449183399541"}
+[debug] [2026-02-15T16:06:33.822Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:33.822Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:33.822Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 [none]
+[debug] [2026-02-15T16:06:34.804Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 200
+[debug] [2026-02-15T16:06:34.804Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 {"name":"operations/create_project.global.6571955449183399541"}
+[debug] [2026-02-15T16:06:35.311Z] [Project Creation Poller] Retrying task index 0
+[debug] [2026-02-15T16:06:35.313Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:35.314Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:35.314Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 [none]
+[debug] [2026-02-15T16:06:35.624Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 200
+[debug] [2026-02-15T16:06:35.624Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.6571955449183399541 {"name":"operations/create_project.global.6571955449183399541","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"270620022971","projectId":"t2md-app","lifecycleState":"ACTIVE","name":"t2md-app","createTime":"2026-02-15T16:06:35.130773Z"}}
+[debug] [2026-02-15T16:06:35.627Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:35.627Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:06:35.628Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/t2md-app:addFirebase [none]
+[debug] [2026-02-15T16:06:36.762Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/t2md-app:addFirebase 403
+[debug] [2026-02-15T16:06:36.763Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/t2md-app:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-02-15T16:06:36.765Z] Request to https://firebase.googleapis.com/v1beta1/projects/t2md-app:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2026-02-15T16:06:36.931Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/t2md-app:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:330:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
+[debug] [2026-02-15T16:08:07.964Z] ----------------------------------------------------------------------
+[debug] [2026-02-15T16:08:07.966Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-02-15T16:08:07.967Z] CLI Version:   15.6.0
+[debug] [2026-02-15T16:08:07.967Z] Platform:      win32
+[debug] [2026-02-15T16:08:07.967Z] Node Version:  v24.13.1
+[debug] [2026-02-15T16:08:07.967Z] Time:          Sun Feb 15 2026 18:08:07 GMT+0200 (Israel Standard Time)
+[debug] [2026-02-15T16:08:07.967Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\kfir6\Desktop\study\nutrigenetics\dabetes_app\T2MD_app\t2md_app\build\web
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-02-15T16:08:13.651Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-15T16:08:13.651Z] > authorizing via signed-in user (kfir648@gmail.com)
+[debug] [2026-02-15T16:08:18.859Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:18.859Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:18.862Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2026-02-15T16:08:18.862Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"t2dm-app"}
+[debug] [2026-02-15T16:08:19.261Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2026-02-15T16:08:19.261Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"t2dm-app"}
+[debug] [2026-02-15T16:08:19.851Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:19.851Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:19.851Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2026-02-15T16:08:19.852Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"t2dm-app","name":"t2dm-app"}
+[debug] [2026-02-15T16:08:20.990Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2026-02-15T16:08:20.990Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.7091427012099639804"}
+[debug] [2026-02-15T16:08:20.992Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:20.993Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:20.993Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 [none]
+[debug] [2026-02-15T16:08:21.910Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 200
+[debug] [2026-02-15T16:08:21.911Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 {"name":"operations/create_project.global.7091427012099639804"}
+[debug] [2026-02-15T16:08:22.426Z] [Project Creation Poller] Retrying task index 0
+[debug] [2026-02-15T16:08:22.426Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:22.427Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:22.427Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 [none]
+[debug] [2026-02-15T16:08:22.731Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 200
+[debug] [2026-02-15T16:08:22.731Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7091427012099639804 {"name":"operations/create_project.global.7091427012099639804","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"950819135698","projectId":"t2dm-app","lifecycleState":"ACTIVE","name":"t2dm-app","createTime":"2026-02-15T16:08:22.075200Z"}}
+[debug] [2026-02-15T16:08:22.735Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:22.735Z] Checked if tokens are valid: true, expires at: 1771174961688
+[debug] [2026-02-15T16:08:22.736Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/t2dm-app:addFirebase [none]
+[debug] [2026-02-15T16:08:24.165Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/t2dm-app:addFirebase 403
+[debug] [2026-02-15T16:08:24.166Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/t2dm-app:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-02-15T16:08:24.167Z] Request to https://firebase.googleapis.com/v1beta1/projects/t2dm-app:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2026-02-15T16:08:24.326Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/t2dm-app:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\kfir6\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:330:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
